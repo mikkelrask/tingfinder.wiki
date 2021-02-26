@@ -3,20 +3,25 @@
 **Before installing make sure Google Chrome, chromedriver, python and pip installed and in PATH.**
 ### Ubuntu-based systems
 - **Install python and pip**
-- `sudo apt update`
-- `sudo apt install python3 python3-pip`
+```
+sudo apt update
+sudo apt install python3 python3-pip
+```
 - **Install Google Chrome**
-- `sudo curl -sS -o - https://dl-ssl.google.com/linux/linux_signing_key.pub | apt-key add`
-- `sudo echo "deb [arch=amd64]  http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list`
-- `sudo apt-get -y update`
-- `sudo apt-get -y install google-chrome-stable`
+```
+sudo curl -sS -o - https://dl-ssl.google.com/linux/linux_signing_key.pub | apt-key add
+sudo echo "deb [arch=amd64]  http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list
+sudo apt-get -y update
+sudo apt-get -y install google-chrome-stable
+```
 - **Install chromedriver**
-- `wget https://chromedriver.storage.googleapis.com/2.41/chromedriver_linux64.zip`
-- `unzip chromedriver_linux64.zip`
-- `sudo mv chromedriver /usr/bin/chromedriver`
-- `sudo chown root:root /usr/bin/chromedriver`
-- `sudo chmod +x /usr/bin/chromedriver`
-
+```
+wget https://chromedriver.storage.googleapis.com/2.41/chromedriver_linux64.zip
+unzip chromedriver_linux64.zip
+sudo mv chromedriver /usr/bin/chromedriver
+sudo chown root:root /usr/bin/chromedriver
+sudo chmod +x /usr/bin/chromedriver
+```
 ### Arch based systems
 - **With yay:**
 - `yay -S python3 python3-pip google-chrome chromedriver`
@@ -27,10 +32,10 @@
 ### Install (Linux/macOS)
 Open up a terminal and paste in the following and hit enter
 ```
-git clone https://github.com/mikkelrask/tingfinder.git`
-`cd tingfinder`
-`chmod +x install.sh`
-`./install.sh`
+git clone https://github.com/mikkelrask/tingfinder.git
+cd tingfinder
+chmod +x install.sh
+./install.sh
 ```
 
 This will install tingfinder and it's python dependencies through pip. 
