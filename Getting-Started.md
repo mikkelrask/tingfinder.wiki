@@ -29,7 +29,7 @@ sudo chmod +x /usr/bin/chromedriver
 - `paru python3 python3-pip google-chrome chromedriver`
 
 
-### Install (Linux/macOS)
+## Install tingfinder (Linux/macOS)
 Open up a terminal and paste in the following and hit enter
 ```
 git clone https://github.com/mikkelrask/tingfinder.git
