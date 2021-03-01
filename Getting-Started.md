@@ -58,7 +58,7 @@ Download the latest `standalone` version from the [releases](https://github.com/
 4. Put in all of your search terms and min/max price in the following format 
 `"seach term",min-price-in-DKK,max-price-in-DKK`
 example:
-`"star trek communicator",200,500
+`"star trek communicator",200,500`
 
 ### Search
 With the script correctly configured you can run the script manually simply by typing `tingfinder.py` in a terminal. A search will start and show you the output in the terminal, and still push notifications if new lots are available.
