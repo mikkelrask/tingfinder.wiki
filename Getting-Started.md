@@ -52,11 +52,13 @@ Download the latest `standalone` version from the [releases](https://github.com/
 
 
 ### Configure
-1. Open up ``config.py`` file located in the `$HOME/.config/tingfinder` directory, in a text editor. (i.e with `nano $HOME/.config/tingfinder.config.py`)
+1. Open up ``config.yml`` file located in the `$HOME/.config/tingfinder` directory, in a text editor. (i.e with `nano $HOME/.config/tingfinder.config.py`)
 2. Fill out the fields in the dictionary with your ``postal_code`` and ``search_radius`` to activate search radius. Defaults are set to Copenhagen, Denmark and a search radius of 100km.
 3. Open the ``search-agent.csv`` located in the `$HOME/.config/tingfinder` directory in a text editor. (i.e with `nano $HOME/.config/tingfinder/search-agent.py`)
 4. Put in all of your search terms and min/max price in the following format 
 `"seach term",min-price-in-DKK,max-price-in-DKK`
+example:
+`"star trek communicator",200,500
 
 ### Search
 With the script correctly configured you can run the script manually simply by typing `tingfinder.py` in a terminal. A search will start and show you the output in the terminal, and still push notifications if new lots are available.
